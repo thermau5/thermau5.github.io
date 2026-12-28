@@ -453,7 +453,7 @@
             justify-content: space-between;
             gap: 6px 18px;
         }
-        .xp-head a.org {
+        .xp-head .org {
             font-size: clamp(1.15rem, 2.2vw, 1.4rem);
             font-weight: 500;
             letter-spacing: -0.02em;
@@ -743,21 +743,18 @@
                             <p class="xp-role">Resident</p>
                         </div>
                     </div>
-                    <!-- MediaTek -->
+                    <!-- Stealth -->
                     <div class="xp-item">
                         <div class="xp-logo">
-                            <a href="https://www.mediatek.com/" target="_blank" rel="noopener noreferrer">
-                                <img src="mediatek_logo.jpg" alt="MediaTek Logo" width="48" height="48">
-                            </a>
+                            <img src="stealth_logo.svg" alt="" width="48" height="48">
                         </div>
                         <div class="xp-main">
                             <div class="xp-head">
-                                <a class="org" href="https://www.mediatek.com/" target="_blank" rel="noopener noreferrer">MediaTek</a>
-                                <span class="xp-date">Remote · Jul 2026 - Present</span>
+                                <span class="org">Stealth</span>
+                                <span class="xp-date">San Francisco Bay Area · Jul 2026 - Present</span>
                             </div>
-                            <p class="xp-role">Research Partner</p>
-                            <p class="xp-desc">Building a multi-physics world model for chips.</p>
-                            <p class="xp-note">Pitched the Chairman and initiated the project.</p>
+                            <p class="xp-role">Shareholder</p>
+                            <p class="xp-desc">AI infra for IC design.</p>
                         </div>
                     </div>
                     <!-- UW AI and Machine Learning for Engineering -->
@@ -775,29 +772,6 @@
                             <p class="xp-role">ML Research</p>
                             <p class="xp-desc">Koopman theory and JEPA representation.</p>
                             <p class="xp-note">Advised by Prof. Steven Brunton.</p>
-                        </div>
-                    </div>
-                    <!-- Caltech -->
-                    <div class="xp-item">
-                        <div class="xp-logo">
-                            <a href="https://www.caltech.edu/" target="_blank" rel="noopener noreferrer">
-                                <img src="caltech_logo.jpg" alt="Caltech Logo" width="48" height="48">
-                            </a>
-                        </div>
-                        <div class="xp-main">
-                            <div class="xp-head">
-                                <a class="org" href="https://www.caltech.edu/" target="_blank" rel="noopener noreferrer">California Institute of Technology</a>
-                                <span class="xp-date">Pasadena, CA · Mar 2025 - Jan 2026</span>
-                            </div>
-                            <p class="xp-role">Research Fellow</p>
-                            <button type="button" class="xp-toggle" onclick="toggleContent('exp1', this, '[Show details]', '[Hide details]')">[Show details]</button>
-                            <div id="exp1" class="hidden xp-details">
-                                <ul>
-                                    <li>Decoupled Diffusion Inverse Solver (DDIS): a physics-aware and data-efficient modeling for inverse problems.</li>
-                                    <li>Develop a theory of diffusion guidance that motivates our DDIS design.</li>
-                                </ul>
-                                <p class="xp-note">Intern at AI4Science Lab. Advised by Prof. Anima Anandkumar and PhD student Jiachen Yao.</p>
-                            </div>
                         </div>
                     </div>
                     <!-- Northwestern -->
@@ -821,6 +795,29 @@
                                     <li>Computational Hardness of the Modern Hopfield Model. (ICML 2024)</li>
                                 </ul>
                                 <p class="xp-note">Advised by Prof. Han Liu and PhD Jerry Yao-Chieh Hu.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Caltech -->
+                    <div class="xp-item">
+                        <div class="xp-logo">
+                            <a href="https://www.caltech.edu/" target="_blank" rel="noopener noreferrer">
+                                <img src="caltech_logo.jpg" alt="Caltech Logo" width="48" height="48">
+                            </a>
+                        </div>
+                        <div class="xp-main">
+                            <div class="xp-head">
+                                <a class="org" href="https://www.caltech.edu/" target="_blank" rel="noopener noreferrer">California Institute of Technology</a>
+                                <span class="xp-date">Pasadena, CA · Mar 2025 - Jan 2026</span>
+                            </div>
+                            <p class="xp-role">Research Fellow</p>
+                            <button type="button" class="xp-toggle" onclick="toggleContent('exp1', this, '[Show details]', '[Hide details]')">[Show details]</button>
+                            <div id="exp1" class="hidden xp-details">
+                                <ul>
+                                    <li>Decoupled Diffusion Inverse Solver (DDIS): a physics-aware and data-efficient modeling for inverse problems.</li>
+                                    <li>Develop a theory of diffusion guidance that motivates our DDIS design.</li>
+                                </ul>
+                                <p class="xp-note">Intern at AI4Science Lab. Advised by Prof. Anima Anandkumar and PhD student Jiachen Yao.</p>
                             </div>
                         </div>
                     </div>
@@ -902,10 +899,10 @@
                     </div>
                     <!-- ICML -->
                     <div class="community-card">
-                        <img src="icml.webp" alt="ICML Conferences" width="880" height="660" loading="lazy" decoding="async">
+                        <img src="neurips.webp" alt="Presenting On JEPA Isotropy at NeurIPS 2026" width="1100" height="474" style="object-position: right center" loading="lazy" decoding="async">
                         <div class="body">
-                            <h3>ICML '24 &amp; '25</h3>
-                            <p>Presenting papers at top-tier ML conferences in Vienna and Vancouver. Connecting with some brilliant minds on Earth.</p>
+                            <h3>ICML '24 &amp; '25, NeurIPS '26</h3>
+                            <p>Presenting papers at top-tier ML conferences in Vienna, Vancouver, and Sydney. Connecting with some brilliant minds on Earth.</p>
                         </div>
                     </div>
                     <!-- HUAP -->
@@ -914,10 +911,6 @@
                         <div class="body">
                             <h3>Harvard x NTU (HUAP)</h3>
                             <p>A club at National Taiwan University for short-term exchange with Harvard students.</p>
-                            <button type="button" class="xp-toggle" onclick="toggleContent('com2', this, '[Learn more]', '[Show less]')">[Learn more]</button>
-                            <div id="com2" class="hidden">
-                                <p>As a PR Member, I fundraised a record-high $4,500 USD cash sponsorship and hosted Harvard students for the Spring Conference.</p>
-                            </div>
                         </div>
                     </div>
                     <!-- NTU Phi-Epsilon-Delta -->
@@ -926,10 +919,6 @@
                         <div class="body">
                             <h3>NTU Phi-Epsilon-Delta</h3>
                             <p>An unofficial fraternity founded in my house next to NTU campus.</p>
-                            <button type="button" class="xp-toggle" onclick="toggleContent('com4', this, '[Learn more]', '[Show less]')">[Learn more]</button>
-                            <div id="com4" class="hidden">
-                                <p>We hosted networking events for NTU, exchange, and overseas Taiwanese students.</p>
-                            </div>
                         </div>
                     </div>
                     <!-- EuPhO -->
@@ -938,10 +927,6 @@
                         <div class="body">
                             <h3>2022 European Physics Olympiad</h3>
                             <p>Team Taiwan at the 2022 European Physics Olympiad at Slovenia.</p>
-                            <button type="button" class="xp-toggle" onclick="toggleContent('com6', this, '[Learn more]', '[Show less]')">[Learn more]</button>
-                            <div id="com6" class="hidden">
-                                <p>I founded the team, fundraised the trip, won a bronze medal, and secured my college admission.</p>
-                            </div>
                         </div>
                     </div>
                 </div>
